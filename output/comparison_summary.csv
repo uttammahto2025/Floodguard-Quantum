@@ -1,4 +1,0 @@
-Method,Selected_IDs,Selected_Stations,Objective_Score
-Greedy (Classical Baseline),"[1, 0]","Dommeru, SUNKESULA",-1.708
-Exact Brute-Force,"[0, 1]","SUNKESULA, Dommeru",-1.708
-QAOA (Quantum),"[0, 1]","SUNKESULA, Dommeru",-1.7079999999999997
