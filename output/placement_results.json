@@ -1,0 +1,27 @@
+{
+  "k_sensors": 2,
+  "reps": 2,
+  "qaoa_bitstring": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "qaoa_objective": -1.7079999999999997,
+  "exact_bitstring": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "exact_objective": -1.7079999999999997,
+  "matches_exact": true,
+  "selected_node_ids": [
+    0,
+    1
+  ],
+  "selected_stations": [
+    "SUNKESULA",
+    "Dommeru"
+  ]
+}
