@@ -1,0 +1,5 @@
+node_id,station_name,sub_basin,lat,lon,pop_density,risk_score,risk_level
+0,SUNKESULA,Krishna,15.875833,77.833056,0.9,0.77,High
+1,Dommeru,Godavari,17.02,81.662778,0.78,0.95,High
+2,Gokavaram_1,Godavari,17.234444,81.849722,0.67,0.63,Medium
+3,P Gannavaram,Godavari,16.528889,81.962222,0.55,0.4,Low
